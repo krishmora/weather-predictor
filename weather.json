@@ -1,0 +1,40 @@
+{
+  "cities": [
+    {
+      "name": "London",
+      "country": "UK",
+      "temp": 18,
+      "humidity": 67,
+      "wind": 5,
+      "desc": "Cloudy",
+      "icon": "☁️"
+    },
+    {
+      "name": "New York",
+      "country": "US",
+      "temp": 22,
+      "humidity": 60,
+      "wind": 3,
+      "desc": "Sunny",
+      "icon": "☀️"
+    },
+    {
+      "name": "Tokyo",
+      "country": "JP",
+      "temp": 27,
+      "humidity": 70,
+      "wind": 4,
+      "desc": "Rainy",
+      "icon": "🌧️"
+    },
+    {
+      "name": "Delhi",
+      "country": "IN",
+      "temp": 30,
+      "humidity": 55,
+      "wind": 6,
+      "desc": "Hot and Clear",
+      "icon": "🌤️"
+    }
+  ]
+}
